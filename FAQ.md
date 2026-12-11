@@ -2359,3 +2359,19 @@ https://github.com/rustdesk/rustdesk/releases
 Custom client release announcements:
 
 https://github.com/rustdesk/rustdesk-server-pro/discussions
+
+### Improving P2P Success Rate
+
+To improve the success rate of direct (P2P) connections, enable the following four options in the RustDesk client on the controlling side (the side initiating remote connections).
+
+<img width="554" height="276" alt="image" src="https://github.com/user-attachments/assets/f169a8c5-5326-40d8-b48d-fae6b5be9769" />
+
+
+You can also preconfigure these options in your custom clients using the following [advanced settings](https://rustdesk.com/docs/en/self-host/client-configuration/advanced-settings/#enable-tcp-punch):
+
+```
+enable-tcp-punch=Y
+enable-udp-punch=Y
+enable-ipv6-punch=Y
+enable-webrtc=Y
+```
